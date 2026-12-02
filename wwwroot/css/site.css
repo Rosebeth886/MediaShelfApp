@@ -1,0 +1,224 @@
+:root {
+    --forest: #162b22;
+    --forest-mid: #213e31;
+    --forest-hover: #2b4f3f;
+    --creme: #f4efe6;
+    --creme-card: #fbf8f2;
+    --creme-hover: #efe7d8;
+    --border-creme: #d8ccb8;
+    --ink: #17241e;
+    --muted: #55685e;
+    --danger: #8f2d2d;
+}
+
+html {
+    font-size: 15px;
+}
+
+body {
+    background-color: var(--creme);
+    color: var(--ink);
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+/* Navbar & Footer */
+.navbar,
+footer.footer {
+    background-color: var(--forest) !important;
+    color: var(--creme) !important;
+    border-color: var(--forest-mid) !important;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+footer.footer,
+footer.footer a {
+    color: var(--creme) !important;
+}
+
+.navbar .navbar-brand {
+    letter-spacing: 0.03em;
+}
+
+.navbar .nav-link {
+    opacity: 0.88;
+    transition: opacity 0.15s ease;
+}
+
+.navbar .nav-link:hover {
+    opacity: 1;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* Headings */
+h1, h2 {
+    color: var(--forest);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}
+
+/* Card & Form Containers */
+.shelf-card {
+    background-color: var(--creme-card);
+    border: 1px solid var(--border-creme);
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 10px rgba(22, 43, 34, 0.05);
+}
+
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    align-items: center;
+    background-color: var(--creme-card);
+    border: 1px solid var(--border-creme);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+    margin-bottom: 1.25rem;
+}
+
+/* Inputs & Selects */
+input[type="text"],
+input[type="number"],
+select,
+.form-control,
+.form-select {
+    background-color: #ffffff;
+    color: var(--ink);
+    border: 1px solid var(--border-creme);
+    border-radius: 6px;
+    padding: 0.45rem 0.75rem;
+}
+
+input:focus,
+select:focus,
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--forest);
+    box-shadow: 0 0 0 0.18rem rgba(22, 43, 34, 0.18);
+    outline: none;
+}
+
+/* Buttons */
+.btn-forest,
+button[type="submit"],
+input[type="submit"] {
+    background-color: var(--forest);
+    color: var(--creme);
+    border: 1px solid var(--forest);
+    border-radius: 6px;
+    padding: 0.45rem 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.15s ease;
+}
+
+.btn-forest:hover,
+button[type="submit"]:hover,
+input[type="submit"]:hover {
+    background-color: var(--forest-hover);
+    color: var(--creme);
+}
+
+.btn-creme {
+    background-color: transparent;
+    color: var(--forest);
+    border: 1px solid var(--border-creme);
+    border-radius: 6px;
+    padding: 0.45rem 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-creme:hover {
+    background-color: var(--creme-hover);
+    color: var(--forest);
+}
+
+.btn-danger-soft {
+    background-color: var(--danger);
+    color: #fff;
+    border: 1px solid var(--danger);
+}
+
+.btn-danger-soft:hover {
+    background-color: #742222;
+    color: #fff;
+}
+
+/* Table */
+.table-wrap {
+    background-color: var(--creme-card);
+    border: 1px solid var(--border-creme);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(22, 43, 34, 0.05);
+}
+
+.table {
+    margin-bottom: 0;
+    color: var(--ink);
+}
+
+.table thead th {
+    background-color: var(--forest);
+    color: var(--creme);
+    font-weight: 600;
+    border-bottom: none;
+    padding: 0.8rem 1rem;
+}
+
+.table td {
+    padding: 0.75rem 1rem;
+    border-color: var(--border-creme);
+    vertical-align: middle;
+}
+
+.table tbody tr:hover {
+    background-color: var(--creme-hover);
+}
+
+/* Status & Shelf Pills */
+.badge-shelf {
+    background-color: #e3ece6;
+    color: var(--forest);
+    border: 1px solid #c4d5ca;
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 500;
+}
+
+.badge-status {
+    background-color: var(--creme);
+    color: var(--muted);
+    border: 1px solid var(--border-creme);
+    padding: 0.22rem 0.55rem;
+    border-radius: 6px;
+    font-size: 0.82rem;
+}
+
+/* Action Links */
+.action-link {
+    color: var(--forest);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.action-link:hover {
+    text-decoration: underline;
+}
+
+.action-delete {
+    color: var(--danger);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.action-delete:hover {
+    text-decoration: underline;
+}

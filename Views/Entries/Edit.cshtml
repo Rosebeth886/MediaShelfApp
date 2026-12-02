@@ -1,0 +1,46 @@
+@model MediaShelfApp.Models.MediaEntry
+@{
+    ViewData["Title"] = "Edit Entry";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <h1 class="mb-3">Edit Entry</h1>
+        <div class="shelf-card">
+            <form asp-action="Edit" asp-route-id="@Model.Id" method="post">
+                <div class="mb-3">
+                    <label asp-for="Title" class="form-label fw-semibold"></label>
+                    <input asp-for="Title" class="form-control" required />
+                </div>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label asp-for="Year" class="form-label fw-semibold"></label>
+                        <input asp-for="Year" type="number" class="form-control" />
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label asp-for="Rating" class="form-label fw-semibold"></label>
+                        <input asp-for="Rating" type="number" min="1" max="5" class="form-control" />
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label asp-for="Status" class="form-label fw-semibold"></label>
+                    <select asp-for="Status" class="form-select">
+                        <option value="Backlog">Backlog</option>
+                        <option value="Reading">Reading</option>
+                        <option value="Playing">Playing</option>
+                        <option value="Completed">Completed</option>
+                        <option value="Dropped">Dropped</option>
+                    </select>
+                </div>
+                <div class="mb-4">
+                    <label asp-for="ShelfId" class="form-label fw-semibold">Shelf</label>
+                    <select asp-for="ShelfId" asp-items="ViewBag.Shelves" class="form-select"></select>
+                </div>
+                <div class="d-flex gap-2">
+                    <button type="submit">Save Changes</button>
+                    <a asp-action="Index" class="btn-creme">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

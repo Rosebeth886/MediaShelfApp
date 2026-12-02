@@ -1,0 +1,20 @@
+@model MediaShelfApp.Models.MediaEntry
+@{
+    ViewData["Title"] = "Delete Entry";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <h1 class="mb-3">Delete Entry</h1>
+        <div class="shelf-card">
+            <p class="mb-4">
+                Are you sure you want to delete <strong>@Model.Title</strong>
+                from <span class="badge-shelf">@Model.Shelf?.Name</span>?
+            </p>
+            <form asp-action="Delete" asp-route-id="@Model.Id" method="post" class="d-flex gap-2">
+                <button type="submit" class="btn-danger-soft">Delete</button>
+                <a asp-action="Index" class="btn-creme">Cancel</a>
+            </form>
+        </div>
+    </div>
+</div>
